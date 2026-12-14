@@ -1,0 +1,25 @@
+# tofu-modules
+
+> Opinionated OpenTofu modules (`gke-cluster`, `eks-cluster`) validated offline with `tofu validate`, `tflint`, and mock-provider `tofu test` runs.
+
+## Core Documentation
+
+- [README.md](README.md): Module overview, local `make check` workflow, versioning, and CI checks.
+- [AGENTS.md](AGENTS.md): Repository checks, consumer pinning (`MODULES_REF`), commit rules, and public-safety boundaries (mirrored to `CLAUDE.md` and `GEMINI.md`).
+- [docs/validation-tooling.md](docs/validation-tooling.md): Local validation and scaffolding helper notes.
+- [docs/eks-subnet-receipt.md](docs/eks-subnet-receipt.md): Offline mock-plan receipt for EKS subnet inputs.
+
+## Modules & Entrypoints
+
+- [modules/eks-cluster/README.md](modules/eks-cluster/README.md): EKS Auto Mode and managed node group cluster module.
+- [modules/gke-cluster/README.md](modules/gke-cluster/README.md): GKE Autopilot and Standard cluster module.
+- [Makefile](Makefile): Local check targets (`make check`, `make eks-cluster`, `make gke-cluster`).
+- [bin/eks-subnet-receipt.py](bin/eks-subnet-receipt.py): Offline mock-plan evidence generator for EKS subnet inputs.
+
+## Governance
+
+- [LICENSE](LICENSE): MIT License.
+- [SECURITY.md](SECURITY.md): Private vulnerability reporting policy.
+- [AI_POLICY.md](AI_POLICY.md): AI-assisted contribution rules and zero-attribution policy.
+- [CONTRIBUTING.md](CONTRIBUTING.md): Pull request and local check guidelines.
+- [SUPPORT.md](SUPPORT.md): Support channels and redacted reporting instructions.
