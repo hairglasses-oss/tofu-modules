@@ -7,8 +7,8 @@ every platform default (network, encryption, private endpoints, logging).
 
 | Module | What it builds | Requester-facing knobs |
 |---|---|---|
-| [`gke-cluster`](modules/gke-cluster) | GKE Autopilot or Standard, private nodes, Dataplane V2, workload identity | `mode`, `size` (S/M/L), `region`, `release_channel` |
-| [`eks-cluster`](modules/eks-cluster) | EKS Auto Mode or managed node group, private endpoint, KMS secrets encryption, API auth mode | `compute_mode`, `size` (S/M/L), `kubernetes_version` |
+| [`gke-cluster`](modules/gke-cluster/README.md) | GKE Autopilot or Standard, private nodes, Dataplane V2, workload identity | `mode`, `size` (S/M/L), `region`, `release_channel` |
+| [`eks-cluster`](modules/eks-cluster/README.md) | EKS Auto Mode or managed node group, private endpoint, KMS secrets encryption, API auth mode | `compute_mode`, `size` (S/M/L), `kubernetes_version` |
 
 ## Run the examples before committing
 
