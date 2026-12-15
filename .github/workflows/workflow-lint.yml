@@ -9,14 +9,14 @@ permissions:
   contents: read
 jobs:
   actionlint:
-    runs-on: ubuntu-24.04
+    runs-on: ${{ fromJSON(vars.HG_RUNS_ON || '"ubuntu-24.04"') }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {persist-credentials: false}
       - uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
   zizmor:
-    runs-on: ubuntu-24.04
+    runs-on: ${{ fromJSON(vars.HG_RUNS_ON || '"ubuntu-24.04"') }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
